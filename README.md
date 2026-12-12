@@ -56,3 +56,7 @@ The model is evaluated using:
 
 ## 9. Conclusion
 This project demonstrates how Simple Linear Regression can be applied to predict sales using TV advertising expenditure.
+
+## Running the notebook
+
+Open `Linear_Regression.ipynb` from the repository root so the notebook can read `Advertising.csv`.
